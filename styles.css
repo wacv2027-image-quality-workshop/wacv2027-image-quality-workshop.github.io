@@ -265,6 +265,25 @@ header {
     margin-bottom: 0.75rem;
 }
 
+.speaker-card .talk-title {
+    color: #1e3a5f;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.speaker-card .talk-abstract {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.speaker-card .talk-abstract strong {
+    color: #1e3a5f;
+}
+
 .speaker-card .bio {
     color: #777;
     font-size: 0.9rem;
